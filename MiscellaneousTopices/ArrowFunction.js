@@ -14,3 +14,7 @@ sum(2,3)
 const mul = (a,b) => a*b; //implicit return
 
 console.log(mul(2,4))
+
+//this with Arrow Function
+
+

@@ -9,10 +9,17 @@ const student = {
     math : 84,
     phy :72,
     getAvg() {
+        console.log(this) // all elements print of object
         let avg = Math.floor((this.eng + this.math + this.phy) /3);
         console.log(`${this.name} got avg marks = ${avg}`);
         
     }
 
 }
+
+function getAvg() {
+        console.log(this) // all elements print of object
+        
+    }
 student.getAvg()
+getAvg() // window object
